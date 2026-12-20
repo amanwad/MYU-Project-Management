@@ -17,6 +17,7 @@ This policy explains what information we collect, how we use it, and the choices
 
 ## SMS / text messaging
 - We send text messages only to people who have opted in.
+- We do not sell or share your SMS opt-in data or personal information with third parties for marketing purposes.
 - **Mobile information will not be shared with third parties or affiliates for marketing or promotional purposes.** Text messaging originator opt-in data and consent will not be shared with any third parties.
 - We may use service providers (for example, an SMS delivery platform such as Twilio) solely to deliver messages on our behalf.
 - Reply **STOP** to opt out at any time, or **HELP** for help. Message and data rates may apply. Message frequency varies.
